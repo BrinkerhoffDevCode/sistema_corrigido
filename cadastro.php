@@ -3,6 +3,8 @@ include 'conexao.php';
 
 session_start();
 
+$mensagem = '';
+
 if ($_SERVER['REQUEST_METHOD'] === "POST" && isset($_POST['register'])) {
     $nome = trim($_POST['nome'] ?? "");
     $cpf = trim($_POST['cpf'] ?? "");
