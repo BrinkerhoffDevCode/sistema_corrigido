@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS manutencao DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE manutencao;
+
+CREATE TABLE IF NOT EXISTS clientes (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(100) NOT NULL,
+  cpf VARCHAR(14) NOT NULL UNIQUE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+INSERT INTO clientes (nome, cpf) VALUES
+('João Silva', '123.456.789-00'),
+('Maria Oliveira', '987.654.321-00');
